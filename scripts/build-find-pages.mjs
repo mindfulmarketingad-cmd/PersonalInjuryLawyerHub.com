@@ -444,7 +444,7 @@ function renderPage({ title, description, url, breadcrumbHtml, breadcrumbItems, 
   <meta property="og:type" content="website">
   <link rel="stylesheet" href="/css/style.css">
   <link rel="stylesheet" href="/vendor/leaflet.css">
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9332749804326149" crossorigin="anonymous"></script>${breadcrumbJsonLd}${faqs && faqs.length ? faqJsonLdFor(faqs) : ""}
+  <meta name="google-adsense-account" content="ca-pub-9332749804326149"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9332749804326149" crossorigin="anonymous"></script>${breadcrumbJsonLd}${faqs && faqs.length ? faqJsonLdFor(faqs) : ""}
 </head>
 <body>
   <header class="site-header">
@@ -848,7 +848,7 @@ function partnerPageHtml(l) {
   <meta property="og:type" content="website">
   <link rel="stylesheet" href="/css/style.css">
   <link rel="stylesheet" href="/vendor/leaflet.css">
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9332749804326149" crossorigin="anonymous"></script>${localBusinessJsonLd}${faqJsonLdFor(pFaqs)}
+  <meta name="google-adsense-account" content="ca-pub-9332749804326149"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9332749804326149" crossorigin="anonymous"></script>${localBusinessJsonLd}${faqJsonLdFor(pFaqs)}
 </head>
 <body data-listing-slug="${esc(l.slug || "")}" data-listing-name="${esc(l.name || "")}" data-listing-city="${esc(l.city || "")}">
   <header class="site-header">
@@ -991,7 +991,7 @@ const findHtml = `<!DOCTYPE html>
   <meta name="description" content="Browse personal injury lawyers and attorneys by state and city. Our directory covers all 50 states with ratings, reviews, and locations on an interactive map.">
   <link rel="canonical" href="${SITE}/find.html">
   <link rel="stylesheet" href="/css/style.css">
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9332749804326149" crossorigin="anonymous"></script>
+  <meta name="google-adsense-account" content="ca-pub-9332749804326149"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9332749804326149" crossorigin="anonymous"></script>
 </head>
 <body>
   <header class="site-header">

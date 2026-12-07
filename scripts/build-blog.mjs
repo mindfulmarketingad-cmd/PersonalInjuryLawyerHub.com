@@ -55,7 +55,7 @@ export function renderPost(p) {
   <meta property="og:type" content="article">
   <meta property="og:image" content="${SITE}/assets/featured/search-map.svg">
   <link rel="stylesheet" href="/css/style.css">
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9332749804326149" crossorigin="anonymous"></script>
+  <meta name="google-adsense-account" content="ca-pub-9332749804326149"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9332749804326149" crossorigin="anonymous"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -149,7 +149,7 @@ export function renderIndex(posts) {
   <meta name="description" content="Plain-English guides on finding and working with a personal injury lawyer, understanding claims and deadlines, and protecting your rights after an accident.">
   <link rel="canonical" href="${SITE}/blog/">
   <link rel="stylesheet" href="/css/style.css">
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9332749804326149" crossorigin="anonymous"></script>
+  <meta name="google-adsense-account" content="ca-pub-9332749804326149"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9332749804326149" crossorigin="anonymous"></script>
 </head>
 <body>
   <header class="site-header">
