@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://personalinjurylawyerhub.com/sitemap.xml
+Sitemap: https://www.personalinjurylawyerhub.com/sitemap.xml

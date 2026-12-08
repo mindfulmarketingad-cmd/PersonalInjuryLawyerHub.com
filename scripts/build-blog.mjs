@@ -9,7 +9,7 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
-const SITE = "https://personalinjurylawyerhub.com";
+const SITE = "https://www.personalinjurylawyerhub.com";
 
 function esc(s) {
   return String(s == null ? "" : s)

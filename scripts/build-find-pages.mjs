@@ -15,7 +15,7 @@ import { fileURLToPath } from "node:url";
 import { VARIANT_CONTENT } from "./variant-content.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
-const SITE = "https://personalinjurylawyerhub.com";
+const SITE = "https://www.personalinjurylawyerhub.com";
 const TODAY = new Date().toISOString().slice(0, 10);
 
 const STATE_NAMES = {
